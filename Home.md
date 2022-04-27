@@ -25,4 +25,5 @@ cpu正常，节能三项，睡眠正常，唤醒正常，usb2/3正常，声卡�
 
 # 不会用上传文件功能（I don't know how to upload my EFI files)
 
-阿里云（alidrive）：「EFI」https://www.aliyundrive.com/s/UbBkbT3e8Bg 提取码: t82t
+阿里云（alidrive）：「EFI」https://www.aliyundrive.com/s/kr4tQovzeFx 提取码: 95ms
+
