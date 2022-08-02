@@ -30,4 +30,4 @@ https://www.v2ex.com/t/851153#reply40
 # 不会用上传文件功能（I don't know how to upload my EFI files)
 
 阿里云（alidrive）：「EFI」https://www.aliyundrive.com/s/6XZLEb6d3dS 提取码: y53l。已删除序列号注入，自行添加序列号。
-
+Google drive：https://drive.google.com/drive/folders/12D9p06NSZadkuPDIavAYiyvXQEi9jRQV?usp=sharing
